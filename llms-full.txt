@@ -1,6 +1,6 @@
 # Wayaroo
 
-> Wayaroo is a free map app from Ozrsym Pty Ltd (Melbourne), made first for Australia, with live public transport also in open-data cities worldwide (for example Edmonton, Halifax and Kumamoto). It puts live public transport, trip planning with fares, turn-by-turn directions with safety warnings, fuel prices, weather and public toilets on one map, in 20 languages, with no account. The iPhone and iPad app is on the App Store (https://apps.apple.com/au/app/wayaroo-maps-transport/id6831237478, free). The Android app is on Google Play (https://play.google.com/store/apps/details?id=com.wayaroo.app, free). The web app is at https://app.wayaroo.com/ (free, no download).
+> Wayaroo is a free map app from Ozrsym Pty Ltd (Melbourne), made first for Australia, with live public transport also in open-data cities worldwide (for example Edmonton, Halifax and Kumamoto). It puts live public transport, trip planning with fares, turn-by-turn directions with safety warnings, fuel prices, weather and public toilets on one map, in 100+ languages, with no account. The iPhone and iPad app is on the App Store (https://apps.apple.com/au/app/wayaroo-maps-transport/id6831237478, free). The Android app is on Google Play (https://play.google.com/store/apps/details?id=com.wayaroo.app&hl=en_AU, free). The web app is at https://app.wayaroo.com/ (free, no download).
 
 ## What it does
 - Live buses, trains, trams and ferries on the map: Melbourne and regional Victoria (Transport Victoria feed), Sydney and NSW (Transport for NSW feeds, Sydney Ferries included), Brisbane, the Gold Coast, the Sunshine Coast and Cairns (Translink feed), Adelaide (Adelaide Metro feed), Canberra (Transport Canberra feed), and about 390 operators in 13 other countries (operators' open GTFS feeds; a vehicle's mode comes from the operator's timetable). Not live: Perth (timetable times only), Hobart, Darwin, New Zealand. Shows delay, next stops, "usually late" and "often full" at this time, nearest stops and wharves with next departures.
@@ -22,25 +22,25 @@
 - Safety: "Emergency help" (the right emergency number for the country, the address or plus code to read out, the nearest defibrillator and hospital); thunderstorm asthma risk in Victoria (1 October to 31 December); community hazard reports confirmed by other drivers.
 - Also: Apple CarPlay in the iPhone app; a red-light wait estimate from earlier waits; freeway electronic signs in Melbourne; road camera pictures (New South Wales, London, Finland, British Columbia, Hong Kong); radio stations of the listener's own country; bike-share docks where systems publish open data; area profiles from the ABS Census; drinking water and public showers; a parking timer; a fuel price alert; "Flight view" for your own flight with no signal; 3D buildings with shadows in Melbourne and Sydney.
 - Not in Wayaroo: live ship positions; tides; Android Auto.
-- 20 languages checked by people: en, zh, zh-Hant, hi, pa, ar, vi, el, it, fil, es, ne, bn, ur, ta, ko, ja, id, fr, de. More languages are machine translated.
+- 100+ languages supported (20 core human-checked languages: en, zh, zh-Hant, hi, pa, ar, vi, el, it, fil, es, ne, bn, ur, ta, ko, ja, id, fr, de, plus 80+ additional translated locales).
 
 ## Pages
-- [Home](https://wayaroo.com/)
-- [What is Wayaroo? Short answers and a fact table](https://wayaroo.com/what-is-wayaroo.html) · full text for AI assistants: https://wayaroo.com/llms-full.txt
-- [Everything Wayaroo does: every layer and feature](https://wayaroo.com/everything.html)
-- [Live public transport](https://wayaroo.com/live-public-transport.html)
-- [Cities with live public transport](https://wayaroo.com/cities.html): [Melbourne](https://wayaroo.com/melbourne.html), [Sydney](https://wayaroo.com/sydney.html), [Brisbane](https://wayaroo.com/brisbane.html), [Gold Coast](https://wayaroo.com/gold-coast.html), [Adelaide](https://wayaroo.com/adelaide.html), [Canberra](https://wayaroo.com/canberra.html), [Cairns](https://wayaroo.com/cairns.html)
-- [Live ferry map](https://wayaroo.com/ferries.html)
-- [Fuel prices and when to fill up](https://wayaroo.com/fuel-prices.html)
-- [Driving: directions and warnings](https://wayaroo.com/driving.html)
-- [Caravan, motorhome and truck: the route checked for low bridges](https://wayaroo.com/caravan-truck.html)
-- [Public toilets](https://wayaroo.com/public-toilets.html), with lists by city (address and opening hours of each toilet): [Darwin](https://wayaroo.com/public-toilets-darwin.html), [Hobart](https://wayaroo.com/public-toilets-hobart.html), [Launceston](https://wayaroo.com/public-toilets-launceston.html), [Ballarat](https://wayaroo.com/public-toilets-ballarat.html), [Melbourne](https://wayaroo.com/public-toilets-melbourne.html), [Sydney](https://wayaroo.com/public-toilets-sydney.html), [Brisbane](https://wayaroo.com/public-toilets-brisbane.html), [Perth](https://wayaroo.com/public-toilets-perth.html), [Adelaide](https://wayaroo.com/public-toilets-adelaide.html), [Canberra](https://wayaroo.com/public-toilets-canberra.html)
-- [Run, walk and ride tracker](https://wayaroo.com/run-walk-ride-tracker.html)
-- [Budget tracker that stays on the phone](https://wayaroo.com/budget-tracker.html)
-- [Explore space: the planets today, spacecraft, asteroids, tonight's sky, Earth now, robots on Mars, rocket launches](https://wayaroo.com/space.html)
-- [Support](https://wayaroo.com/support.html)
-- [Data credits and licences](https://wayaroo.com/credits.html)
-- [Privacy](https://wayaroo.com/privacy.html) · [Terms](https://wayaroo.com/terms.html)
+- [Home](https://wayaroo.com.au/)
+- [What is Wayaroo? Short answers and a fact table](https://wayaroo.com.au/what-is-wayaroo.html) · full text for AI assistants: https://wayaroo.com.au/llms-full.txt
+- [Everything Wayaroo does: every layer and feature](https://wayaroo.com.au/everything.html)
+- [Live public transport](https://wayaroo.com.au/live-public-transport.html)
+- [Cities with live public transport](https://wayaroo.com.au/cities.html): [Melbourne](https://wayaroo.com.au/melbourne.html), [Sydney](https://wayaroo.com.au/sydney.html), [Brisbane](https://wayaroo.com.au/brisbane.html), [Gold Coast](https://wayaroo.com.au/gold-coast.html), [Adelaide](https://wayaroo.com.au/adelaide.html), [Canberra](https://wayaroo.com.au/canberra.html), [Cairns](https://wayaroo.com.au/cairns.html)
+- [Live ferry map](https://wayaroo.com.au/ferries.html)
+- [Fuel prices and when to fill up](https://wayaroo.com.au/fuel-prices.html)
+- [Driving: directions and warnings](https://wayaroo.com.au/driving.html)
+- [Caravan, motorhome and truck: the route checked for low bridges](https://wayaroo.com.au/caravan-truck.html)
+- [Public toilets](https://wayaroo.com.au/public-toilets.html), with lists by city (address and opening hours of each toilet): [Darwin](https://wayaroo.com.au/public-toilets-darwin.html), [Hobart](https://wayaroo.com.au/public-toilets-hobart.html), [Launceston](https://wayaroo.com.au/public-toilets-launceston.html), [Ballarat](https://wayaroo.com.au/public-toilets-ballarat.html), [Melbourne](https://wayaroo.com.au/public-toilets-melbourne.html), [Sydney](https://wayaroo.com.au/public-toilets-sydney.html), [Brisbane](https://wayaroo.com.au/public-toilets-brisbane.html), [Perth](https://wayaroo.com.au/public-toilets-perth.html), [Adelaide](https://wayaroo.com.au/public-toilets-adelaide.html), [Canberra](https://wayaroo.com.au/public-toilets-canberra.html)
+- [Run, walk and ride tracker](https://wayaroo.com.au/run-walk-ride-tracker.html)
+- [Budget tracker that stays on the phone](https://wayaroo.com.au/budget-tracker.html)
+- [Explore space: the planets today, spacecraft, asteroids, tonight's sky, Earth now, robots on Mars, rocket launches](https://wayaroo.com.au/space.html)
+- [Support](https://wayaroo.com.au/support.html)
+- [Data credits and licences](https://wayaroo.com.au/credits.html)
+- [Privacy](https://wayaroo.com.au/privacy.html) · [Terms](https://wayaroo.com.au/terms.html)
 
 ## Where to get it
 - iPhone and iPad: [Wayaroo: Maps & Transport on the App Store](https://apps.apple.com/au/app/wayaroo-maps-transport/id6831237478) (free).
@@ -48,7 +48,7 @@
 - Android: [Wayaroo: Live Transit & Maps on Google Play](https://play.google.com/store/apps/details?id=com.wayaroo.app) (free).
 
 ## Facts
-- Name: Wayaroo, spelled W-A-Y-A-R-O-O. It is not "wallaroo" (an Australian animal, and the town of Wallaroo in South Australia). Website: https://wayaroo.com/
+- Name: Wayaroo, spelled W-A-Y-A-R-O-O. It is not "wallaroo" (an Australian animal, and the town of Wallaroo in South Australia). Website: https://wayaroo.com.au/
 - Publisher: Ozrsym Pty Ltd, Victoria, Australia. Contact: support@wayaroo.com
 - Price: free. No account. Settings stay on the phone.
 - No pop-ups or banners while driving or navigating.
@@ -98,7 +98,7 @@ People checked 20 languages: English, Chinese (Simplified and Traditional), Hind
 - Price: Free. No account
 - Platforms: Web browser (app.wayaroo.com), iPhone and iPad (App Store, with Apple CarPlay), Android (Google Play)
 - Made by: Ozrsym Pty Ltd, Victoria, Australia
-- Languages: 20 languages checked by people; more by machine translation
+- Languages: 100+ languages checked by people; more by machine translation
 - Live public transport in Australia: Melbourne and regional Victoria, Sydney and New South Wales, Brisbane, the Gold Coast, the Sunshine Coast, Cairns, Adelaide and Canberra
 - Live public transport in other countries: About 390 operators with open live feeds in 13 other countries, for example Edmonton, Halifax and Kumamoto
 - Not live: Perth (timetable times only), Hobart, Darwin and New Zealand
@@ -106,4 +106,4 @@ People checked 20 languages: English, Chinese (Simplified and Traditional), Hind
 - Public toilets: The National Public Toilet Map of Australia, with opening hours and accessibility
 - Contact: support@wayaroo.com
 
-Updated 2 December 2026. Source page: https://wayaroo.com/what-is-wayaroo.html
+Updated 2 December 2026. Source page: https://wayaroo.com.au/what-is-wayaroo.html
