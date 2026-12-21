@@ -18,7 +18,7 @@ FACTS = [
     ("Price", "Free. No account"),
     ("Platforms", "Web browser (app.wayaroo.com), iPhone and iPad (App Store, with Apple CarPlay), Android (Google Play)"),
     ("Made by", "Ozrsym Pty Ltd, Victoria, Australia"),
-    ("Languages", "20 languages checked by people; more by machine translation"),
+    ("Languages", "100+ languages (20 core human-checked plus 80+ additional translated locales)"),
     ("Live public transport in Australia", "Melbourne and regional Victoria, Sydney and New South Wales, Brisbane, the Gold Coast, the Sunshine Coast, Cairns, Adelaide and Canberra"),
     ("Live public transport in other countries", "About 390 operators with open live feeds in 13 other countries, for example Edmonton, Halifax and Kumamoto"),
     ("Not live", "Perth (timetable times only), Hobart, Darwin and New Zealand"),
@@ -38,7 +38,7 @@ QA = [
     ("Does Wayaroo show public toilets?", "Yes. Wayaroo shows the toilets of the National Public Toilet Map of Australia with opening hours and accessibility, plus customer toilets in shops, libraries and service stations."),
     ("Does Wayaroo work with Apple CarPlay?", "Yes. The iPhone app works with Apple CarPlay. Android Auto is not in Wayaroo."),
     ("Where does the live transport data come from?", "From each operator's own open live feed, for example Transport Victoria, Transport for NSW, Translink, Adelaide Metro and Transport Canberra. Positions can be late or wrong, so always check the sign at the stop."),
-    ("Which languages does Wayaroo support?", "People checked 20 languages: English, Chinese (Simplified and Traditional), Hindi, Punjabi, Arabic, Vietnamese, Greek, Italian, Filipino, Spanish, Nepali, Bengali, Urdu, Tamil, Korean, Japanese, Indonesian, French and German. More languages are machine translated."),
+    ("Which languages does Wayaroo support?", "Wayaroo supports 100+ languages (20 core human-checked: English, Chinese (Simplified and Traditional), Hindi, Punjabi, Arabic, Vietnamese, Greek, Italian, Filipino, Spanish, Nepali, Bengali, Urdu, Tamil, Korean, Japanese, Indonesian, French and German, plus 80+ additional translated locales)."),
 ]
 
 def page():
@@ -46,11 +46,11 @@ def page():
     title = "What is Wayaroo? The free map app, in short answers"
     desc = "Wayaroo is a free map app from Australia: live public transport, trip plans, directions, fuel prices and public toilets. Short answers and a fact table."
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebPage", "name": "What is Wayaroo?", "url": f"https://wayaroo.com/{path}", "isPartOf": {"@id": "https://wayaroo.com/#website"},
-         "about": {"@id": "https://wayaroo.com/#app"}, "mainEntity": {"@id": "https://wayaroo.com/#app"}, "inLanguage": "en-AU", "datePublished": UPDATED_ISO, "dateModified": UPDATED_ISO},
+        {"@type": "WebPage", "name": "What is Wayaroo?", "url": f"https://wayaroo.com.au/{path}", "isPartOf": {"@id": "https://wayaroo.com.au/#website"},
+         "about": {"@id": "https://wayaroo.com.au/#app"}, "mainEntity": {"@id": "https://wayaroo.com.au/#app"}, "inLanguage": "en-AU", "datePublished": UPDATED_ISO, "dateModified": UPDATED_ISO},
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com/"},
-            {"@type": "ListItem", "position": 2, "name": "What is Wayaroo?", "item": f"https://wayaroo.com/{path}"}]},
+            {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com.au/"},
+            {"@type": "ListItem", "position": 2, "name": "What is Wayaroo?", "item": f"https://wayaroo.com.au/{path}"}]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in QA]}]}
     rows = "".join(f"<tr><td><b>{E(k)}</b></td><td>{E(v)}</td></tr>" for k, v in FACTS)
     qa = "".join(f"\n  <h3>{E(q)}</h3>\n  <p>{E(a)}</p>" for q, a in QA[1:])
@@ -88,7 +88,7 @@ def page():
 def llms_full():
     base = (ROOT / "llms.txt").read_text(encoding="utf-8").rstrip()
     out = base + "\n\n## Questions and answers\n" + "".join(f"\n### {q}\n{a}\n" for q, a in QA)
-    out += "\n## Fact table\n" + "".join(f"- {k}: {v}\n" for k, v in FACTS) + f"\nUpdated {UPDATED}. Source page: https://wayaroo.com/what-is-wayaroo.html\n"
+    out += "\n## Fact table\n" + "".join(f"- {k}: {v}\n" for k, v in FACTS) + f"\nUpdated {UPDATED}. Source page: https://wayaroo.com.au/what-is-wayaroo.html\n"
     (ROOT / "llms-full.txt").write_text(out, encoding="utf-8")
     return "llms-full.txt"
 

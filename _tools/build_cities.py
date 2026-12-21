@@ -29,7 +29,7 @@ FOOT = '''  <footer>
     <p>© 2026 Ozrsym Pty Ltd</p>
   </footer>'''
 CTA = f'''  <section class="cta">
-    <div><b>Get Wayaroo on the App Store or Google Play, or use it in your browser.</b><br><span class="note">Free, no account, 20 languages. For iPhone, iPad and Android.</span></div>
+    <div><b>Get Wayaroo on the App Store or Google Play, or use it in your browser.</b><br><span class="note">Free, no account, 100+ languages. For iPhone, iPad and Android.</span></div>
     <span class="ctabtns"><a class="badge" href="{STORE}">Download on the App Store</a><a class="badge" href="{PLAY}">Get it on Google Play</a><a class="webbadge" href="{APP}" aria-label="Open Wayaroo in your browser: free, no download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.8 8.5h18.4M2.8 15.5h18.4"/></svg><span><small>Free · no download</small><b>Open in your browser</b></span></a></span>
   </section>'''
 
@@ -62,7 +62,7 @@ def og_size(image):
 
 def head(title, desc, path, image, ld, lang="en-AU", alts=None, nav=None, ads=True, noindex=False):
     # Programmatic and translated city/toilet pages carry noindex and no ads to keep the indexed site high value.
-    alt = "" if noindex else "".join(f'\n<link rel="alternate" hreflang="{h}" href="https://wayaroo.com/{u}">' for h, u in (alts or []))
+    alt = "" if noindex else "".join(f'\n<link rel="alternate" hreflang="{h}" href="https://wayaroo.com.au/{u}">' for h, u in (alts or []))
     robots = '\n<meta name="robots" content="noindex, follow">' if noindex else ""
     ad_block = ADS if (ads and not noindex) else ""
     return f'''<!doctype html>
@@ -73,7 +73,7 @@ def head(title, desc, path, image, ld, lang="en-AU", alts=None, nav=None, ads=Tr
 <meta name="apple-itunes-app" content="app-id=6831237478">{robots}
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-<link rel="canonical" href="https://wayaroo.com/{path}">{alt}
+<link rel="canonical" href="https://wayaroo.com.au/{path}">{alt}
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="site.css">
@@ -81,8 +81,8 @@ def head(title, desc, path, image, ld, lang="en-AU", alts=None, nav=None, ads=Tr
 <meta property="og:site_name" content="Wayaroo">
 <meta property="og:title" content="{E(title.split(" | ")[0])}">
 <meta property="og:description" content="{E(desc)}">
-<meta property="og:url" content="https://wayaroo.com/{path}">
-<meta property="og:image" content="https://wayaroo.com/{og_image(image)}">{og_size(image)}
+<meta property="og:url" content="https://wayaroo.com.au/{path}">
+<meta property="og:image" content="https://wayaroo.com.au/{og_image(image)}">{og_size(image)}
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>
@@ -121,12 +121,12 @@ def city_page(c):
     ld = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "WebPage", "name": c["h1"], "url": f"https://wayaroo.com/{path}", "isPartOf": {"@id": "https://wayaroo.com/#website"},
-             "about": {"@id": "https://wayaroo.com/#app"}, "primaryImageOfPage": f"https://wayaroo.com/{image}", "inLanguage": "en-AU", "dateModified": snap_iso},
+            {"@type": "WebPage", "name": c["h1"], "url": f"https://wayaroo.com.au/{path}", "isPartOf": {"@id": "https://wayaroo.com.au/#website"},
+             "about": {"@id": "https://wayaroo.com.au/#app"}, "primaryImageOfPage": f"https://wayaroo.com.au/{image}", "inLanguage": "en-AU", "dateModified": snap_iso},
             {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com/"},
-                {"@type": "ListItem", "position": 2, "name": "Cities", "item": "https://wayaroo.com/cities.html"},
-                {"@type": "ListItem", "position": 3, "name": c["name"], "item": f"https://wayaroo.com/{path}"}]},
+                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com.au/"},
+                {"@type": "ListItem", "position": 2, "name": "Cities", "item": "https://wayaroo.com.au/cities.html"},
+                {"@type": "ListItem", "position": 3, "name": c["name"], "item": f"https://wayaroo.com.au/{path}"}]},
             {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c["faq"]]},
         ],
     }
@@ -217,12 +217,12 @@ def city_page_ja(c):
     ld = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "WebPage", "name": j["h1"], "url": f"https://wayaroo.com/{path}", "isPartOf": {"@id": "https://wayaroo.com/#website"},
-             "about": {"@id": "https://wayaroo.com/#app"}, "primaryImageOfPage": f"https://wayaroo.com/{image}", "inLanguage": "ja", "dateModified": snap_iso},
+            {"@type": "WebPage", "name": j["h1"], "url": f"https://wayaroo.com.au/{path}", "isPartOf": {"@id": "https://wayaroo.com.au/#website"},
+             "about": {"@id": "https://wayaroo.com.au/#app"}, "primaryImageOfPage": f"https://wayaroo.com.au/{image}", "inLanguage": "ja", "dateModified": snap_iso},
             {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com/"},
-                {"@type": "ListItem", "position": 2, "name": "都市一覧", "item": "https://wayaroo.com/cities.html"},
-                {"@type": "ListItem", "position": 3, "name": j["name"], "item": f"https://wayaroo.com/{path}"}]},
+                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com.au/"},
+                {"@type": "ListItem", "position": 2, "name": "都市一覧", "item": "https://wayaroo.com.au/cities.html"},
+                {"@type": "ListItem", "position": 3, "name": j["name"], "item": f"https://wayaroo.com.au/{path}"}]},
             {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in j["faq"]]},
         ],
     }
@@ -319,12 +319,12 @@ def city_page_zh(c):
     ld = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "WebPage", "name": z["h1"], "url": f"https://wayaroo.com/{path}", "isPartOf": {"@id": "https://wayaroo.com/#website"},
-             "about": {"@id": "https://wayaroo.com/#app"}, "primaryImageOfPage": f"https://wayaroo.com/{image}", "inLanguage": "zh-Hans", "dateModified": snap_iso},
+            {"@type": "WebPage", "name": z["h1"], "url": f"https://wayaroo.com.au/{path}", "isPartOf": {"@id": "https://wayaroo.com.au/#website"},
+             "about": {"@id": "https://wayaroo.com.au/#app"}, "primaryImageOfPage": f"https://wayaroo.com.au/{image}", "inLanguage": "zh-Hans", "dateModified": snap_iso},
             {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com/"},
-                {"@type": "ListItem", "position": 2, "name": "城市列表", "item": "https://wayaroo.com/cities.html"},
-                {"@type": "ListItem", "position": 3, "name": z["name"], "item": f"https://wayaroo.com/{path}"}]},
+                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com.au/"},
+                {"@type": "ListItem", "position": 2, "name": "城市列表", "item": "https://wayaroo.com.au/cities.html"},
+                {"@type": "ListItem", "position": 3, "name": z["name"], "item": f"https://wayaroo.com.au/{path}"}]},
             {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in z["faq"]]},
         ],
     }
@@ -480,12 +480,12 @@ def city_page_tr(c, key):
     ld = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "WebPage", "name": z["h1"], "url": f"https://wayaroo.com/{path}", "isPartOf": {"@id": "https://wayaroo.com/#website"},
-             "about": {"@id": "https://wayaroo.com/#app"}, "primaryImageOfPage": f"https://wayaroo.com/{image}", "inLanguage": hl, "dateModified": snap_iso},
+            {"@type": "WebPage", "name": z["h1"], "url": f"https://wayaroo.com.au/{path}", "isPartOf": {"@id": "https://wayaroo.com.au/#website"},
+             "about": {"@id": "https://wayaroo.com.au/#app"}, "primaryImageOfPage": f"https://wayaroo.com.au/{image}", "inLanguage": hl, "dateModified": snap_iso},
             {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com/"},
-                {"@type": "ListItem", "position": 2, "name": w["cities"], "item": "https://wayaroo.com/cities.html"},
-                {"@type": "ListItem", "position": 3, "name": z["name"], "item": f"https://wayaroo.com/{path}"}]},
+                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com.au/"},
+                {"@type": "ListItem", "position": 2, "name": w["cities"], "item": "https://wayaroo.com.au/cities.html"},
+                {"@type": "ListItem", "position": 3, "name": z["name"], "item": f"https://wayaroo.com.au/{path}"}]},
             {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in z["faq"]]},
         ],
     }
@@ -586,8 +586,8 @@ def cities_page():
     path = "cities.html"
     title = "Cities with live public transport on the map | Wayaroo"
     desc = "Where Wayaroo shows buses, trains, trams and ferries live: Australian cities, Kumamoto, Toyama and Mie in Japan, Edmonton, Victoria and Halifax in Canada."
-    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Cities with live public transport in Wayaroo", "url": f"https://wayaroo.com/{path}",
-          "isPartOf": {"@id": "https://wayaroo.com/#website"}, "about": {"@id": "https://wayaroo.com/#app"}, "inLanguage": "en-AU", "dateModified": SNAP_ISO}
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Cities with live public transport in Wayaroo", "url": f"https://wayaroo.com.au/{path}",
+          "isPartOf": {"@id": "https://wayaroo.com.au/#website"}, "about": {"@id": "https://wayaroo.com.au/#app"}, "inLanguage": "en-AU", "dateModified": SNAP_ISO}
     rows = ""
     for c in [x for x in CITIES if x.get("country", "Australia") == "Australia"]:
         live = ", ".join(label[0].upper() + label[1:] if i == 0 else label for i, (label, _) in enumerate(c["counts"]))

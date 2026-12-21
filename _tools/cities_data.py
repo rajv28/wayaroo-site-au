@@ -7,7 +7,7 @@ FARES_CHECKED = "2 November 2026"
 APP = "https://app.wayaroo.com/"
 STORE = "https://apps.apple.com/au/app/wayaroo-maps-transport/id6831237478"
 # Google Play has the Android app since 17 Nov 2026 (the same 9 countries as the App Store).
-PLAY = "https://play.google.com/store/apps/details?id=com.wayaroo.app"
+PLAY = "https://play.google.com/store/apps/details?id=com.wayaroo.app&hl=en_AU"
 
 CITIES = [
     dict(
@@ -81,7 +81,7 @@ CITIES = [
             "<b>Ferries.</b> Every Sydney ferry on the harbour, with the next departures at your wharf. See the <a href=\"ferries.html\">live ferry map</a>.",
             "<b>Fuel prices.</b> The NSW Government's FuelCheck price of every station, the cheapest fuel for your fuel type, and when to fill up. See <a href=\"fuel-prices.html\">fuel prices</a>.",
             "<b>Park&amp;Ride spaces.</b> Tap Parking to see how many spaces are free now at the Park&amp;Ride car parks (Transport for NSW, an estimate), and the car parks near you.",
-            "<b>Your stop, in your language.</b> Wayaroo tells you when your stop is next, in 20 languages.",
+            "<b>Your stop, in your language.</b> Wayaroo tells you when your stop is next, in 100+ languages.",
         ],
         faq=[
             ("Is there a live map of Sydney buses and trains?", "Yes. Wayaroo shows Sydney's trains, metro, buses, ferries and light rail moving on one map. It is free and needs no account."),

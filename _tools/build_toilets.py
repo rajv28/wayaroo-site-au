@@ -85,12 +85,12 @@ def toilet_page(c):
     ld = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "WebPage", "name": f"Public toilets in {name}", "url": f"https://wayaroo.com/{path}", "isPartOf": {"@id": "https://wayaroo.com/#website"},
-             "about": {"@id": "https://wayaroo.com/#app"}, "primaryImageOfPage": f"https://wayaroo.com/{IMAGE}", "inLanguage": "en-AU", "dateModified": CHECKED_ISO},
+            {"@type": "WebPage", "name": f"Public toilets in {name}", "url": f"https://wayaroo.com.au/{path}", "isPartOf": {"@id": "https://wayaroo.com.au/#website"},
+             "about": {"@id": "https://wayaroo.com.au/#app"}, "primaryImageOfPage": f"https://wayaroo.com.au/{IMAGE}", "inLanguage": "en-AU", "dateModified": CHECKED_ISO},
             {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com/"},
-                {"@type": "ListItem", "position": 2, "name": "Public toilets", "item": "https://wayaroo.com/public-toilets.html"},
-                {"@type": "ListItem", "position": 3, "name": name, "item": f"https://wayaroo.com/{path}"}]},
+                {"@type": "ListItem", "position": 1, "name": "Wayaroo", "item": "https://wayaroo.com.au/"},
+                {"@type": "ListItem", "position": 2, "name": "Public toilets", "item": "https://wayaroo.com.au/public-toilets.html"},
+                {"@type": "ListItem", "position": 3, "name": name, "item": f"https://wayaroo.com.au/{path}"}]},
             {"@type": "ItemList", "name": f"Public toilets in {c['where']}", "numberOfItems": n_all, "itemListElement": [
                 {"@type": "ListItem", "position": i, "item": {"@type": "PublicToilet", "name": t[0], "address": t[1],
                                                                "geo": {"@type": "GeoCoordinates", "latitude": t[5], "longitude": t[6]}}}
